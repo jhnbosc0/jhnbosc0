@@ -26,7 +26,10 @@ Developed an agent-based disaster evacuation simulator using Python and A* pathf
 ### 3. [AI Personal Finance Advisor](https://github.com/jhnbosc0/AI-Personal-Finance-Advisor)
 Created a machine learning-based financial analysis system to analyse income, expenses, savings, debt, and repayment patterns. Engineered financial indicators and developed predictive models and financial recommendations.
 
-### 4. Swipe Safe? Quantifying Dating-App Risk in Bangalore
+### 4. [Deep Learning-Based Detection of AI-Generated Images](#)
+Investigating the detection of AI-generated images using the CIFAKE dataset, which contains real and AI-generated images. Comparing transfer-learning architectures including ResNet50, EfficientNetB0, and MobileNetV2 to distinguish authentic images from AI-generated content. The project also explores model explainability using Grad-CAM, robustness evaluation, and an interactive Streamlit application.
+
+### 5. Swipe Safe? Quantifying Dating-App Risk in Bangalore
 Analysed 470+ survey responses, including real and LLM-generated responses, to investigate dating-app safety risks. Performed data preprocessing, exploratory and statistical analysis, predictive modelling, and dashboard development.
 
 ## Education
