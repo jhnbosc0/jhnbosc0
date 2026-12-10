@@ -1,32 +1,64 @@
 # Hi, I'm John Bosco Tom
 
-### MSc Big Data Analytics Student | Aspiring Data Analyst
+### Big Data Analytics | Data Analytics | Machine Learning | AI
 
-I'm currently pursuing an MSc in Big Data Analytics at St. Joseph's University, Bangalore. I completed my BSc in Physics, Chemistry and Mathematics at Christ University, Bangalore.
+M.Sc. Big Data Analytics student at St. Joseph's University, Bengaluru, with a B.Sc. in Physics, Chemistry and Mathematics from Christ University.
 
-I'm interested in Data Analytics, Machine Learning, Artificial Intelligence and building practical data-driven solutions.
+I have hands-on experience in Python, data analytics, machine learning, and AI-driven projects. I enjoy developing analytical models, simulation systems, dashboards, and data-driven applications, with particular interests in Generative AI and Explainable AI.
 
-### Technical Skills
+## Technical Skills
+
 - **Programming:** Python, SQL
-- **Data Analysis:** Pandas, NumPy, Excel
-- **Machine Learning:** Scikit-learn, KMeans, Random Forest, YOLOv8
-- **Visualization:** Matplotlib, Seaborn, Power BI
-- **Tools:** Jupyter Notebook, Google Colab, Git, GitHub, Streamlit
+- **Data Analytics:** Pandas, NumPy, Excel, Scikit-learn, Power BI
+- **Machine Learning:** Regression, Classification, Feature Engineering
+- **Big Data:** Hadoop, Hive, HDFS
+- **Cloud & DevOps:** AWS, Docker, Kubernetes
+- **Tools & Platforms:** Git, Linux, Jupyter Notebook, VS Code
 
-### Featured Projects
+## Projects
 
-| Project | Description |
-|---|---|
-| [Explainable Biomedical RAG](https://github.com/jhnbosc0/Explainable-Biomedical-RAG) | Evidence-grounded biomedical question answering and hallucination detection. |
-| [Disaster Evacuation Simulation](https://github.com/jhnbosc0/Disaster-Evacuation-Simulation) | Agent-based evacuation simulation using A* pathfinding. |
-| [E-Waste Detection and Sorting](https://github.com/jhnbosc0/E-Waste-Detection-and-Sorting) | YOLOv8-based e-waste object detection application. |
-| [AI Personal Finance Advisor](https://github.com/jhnbosc0/AI-Personal-Finance-Advisor) | Financial analysis, customer segmentation and expense/savings prediction. |
+### 1. [Explainable Hallucination Detection & Explainable RAG](https://github.com/jhnbosc0/Explainable-Biomedical-RAG)
+Developing an explainable AI framework combining Retrieval-Augmented Generation (RAG) with hallucination detection for Large Language Models. Focuses on retrieval verification, confidence estimation, and explainability for reliable domain-specific question answering.
 
-### Currently Learning
-- Advanced Machine Learning
-- Explainable AI
-- Data Engineering and Analytics
+### 2. [Disaster Evacuation Simulation](https://github.com/jhnbosc0/Disaster-Evacuation-Simulation)
+Developed an agent-based disaster evacuation simulator using Python and A* pathfinding with congestion-aware route optimization. Includes multi-agent movement, evacuation analytics, congestion maps, and visualizations to evaluate route efficiency.
 
-### Contact
-- GitHub: [@jhnbosc0](https://github.com/jhnbosc0)
+### 3. [AI Personal Finance Advisor](https://github.com/jhnbosc0/AI-Personal-Finance-Advisor)
+Created a machine learning-based financial analysis system to analyse income, expenses, savings, debt, and repayment patterns. Engineered financial indicators and developed predictive models and financial recommendations.
 
+### 4. Swipe Safe? Quantifying Dating-App Risk in Bangalore
+Analysed 470+ survey responses, including real and LLM-generated responses, to investigate dating-app safety risks. Performed data preprocessing, exploratory and statistical analysis, predictive modelling, and dashboard development.
+
+## Education
+
+**St. Joseph's University, Bengaluru**  
+M.Sc. Big Data Analytics | 2025–2027
+
+**Christ University, Bengaluru**  
+B.Sc. Physics, Chemistry & Mathematics | 2022–2025
+
+## Independent Experience
+
+**Independent Academic Tutor | Self-Employed (Part-time)**  
+June 2023 – June 2026
+
+- Provided personalised instruction in Mathematics, Physics, and Statistics.
+- Delivered 500+ hours of tutoring to PU and undergraduate students.
+- Developed customised learning plans and supported examination preparation.
+
+## Certifications
+
+- Introduction to MongoDB | July 2025
+- Introduction to Microsoft Excel | July 2024
+
+## Leadership & Activities
+
+- **Session Facilitator:** Conducted practical sessions on Microsoft Excel and dashboard creation.
+- **Department Volunteer – Photography:** Covered academic and departmental events.
+
+## Connect With Me
+
+- **Email:** [boscotom1080@gmail.com](mailto:boscotom1080@gmail.com)
+- **LinkedIn:** [John Bosco Tom](https://www.linkedin.com/in/john-bosco-tom)
+- **GitHub:** [@jhnbosc0](https://github.com/jhnbosc0)
+- **Location:** Bengaluru, India
