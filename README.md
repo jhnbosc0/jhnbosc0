@@ -26,7 +26,7 @@ Developed an agent-based disaster evacuation simulator using Python and A* pathf
 ### 3. [AI Personal Finance Advisor](https://github.com/jhnbosc0/AI-Personal-Finance-Advisor)
 Created a machine learning-based financial analysis system to analyse income, expenses, savings, debt, and repayment patterns. Engineered financial indicators and developed predictive models and financial recommendations.
 
-### 4. AI-Based E-Waste Detection and Sorting System
+### 4. [AI-Based E-Waste Detection and Sorting System](https://github.com/jhnbosc0/E-Waste-Detection-and-Sorting)
 
 This project presents an AI-powered electronic waste detection and sorting system using a trained YOLOv8 object detection model.
 
