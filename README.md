@@ -17,7 +17,7 @@ I have hands-on experience in Python, data analytics, machine learning, and AI-d
 
 ## Projects
 
-### 1. [Explainable Hallucination Detection & Explainable RAG](https://github.com/jhnbosc0/Explainable-Biomedical-RAG)
+### 1. [Explainable Biomedical Hallucination Detection & Explainable RAG](https://github.com/jhnbosc0/Explainable-Biomedical-RAG)
 Developing an explainable AI framework combining Retrieval-Augmented Generation (RAG) with hallucination detection for Large Language Models. Focuses on retrieval verification, confidence estimation, and explainability for reliable domain-specific question answering.
 
 ### 2. [Disaster Evacuation Simulation](https://github.com/jhnbosc0/Disaster-Evacuation-Simulation)
