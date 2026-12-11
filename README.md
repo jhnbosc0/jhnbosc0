@@ -18,12 +18,15 @@ I have hands-on experience in Python, data analytics, machine learning, and AI-d
 ## Projects
 
 ### 1. [Explainable Biomedical Hallucination Detection & Explainable RAG](https://github.com/jhnbosc0/Explainable-Biomedical-RAG)
+
 Developing an explainable AI framework combining Retrieval-Augmented Generation (RAG) with hallucination detection for Large Language Models. Focuses on retrieval verification, confidence estimation, and explainability for reliable domain-specific question answering.
 
 ### 2. [Disaster Evacuation Simulation](https://github.com/jhnbosc0/Disaster-Evacuation-Simulation)
+
 Developed an agent-based disaster evacuation simulator using Python and A* pathfinding with congestion-aware route optimization. Includes multi-agent movement, evacuation analytics, congestion maps, and visualizations to evaluate route efficiency.
 
 ### 3. [AI Personal Finance Advisor](https://github.com/jhnbosc0/AI-Personal-Finance-Advisor)
+
 Created a machine learning-based financial analysis system to analyse income, expenses, savings, debt, and repayment patterns. Engineered financial indicators and developed predictive models and financial recommendations.
 
 ### 4. [AI-Based E-Waste Detection and Sorting System](https://github.com/jhnbosc0/E-Waste-Detection-and-Sorting)
@@ -32,7 +35,12 @@ This project presents an AI-powered electronic waste detection and sorting syste
 
 The system identifies electronic devices from uploaded images, detects their locations using bounding boxes, and assigns them to predefined sorting categories. A Streamlit application provides an interactive interface for single-image detection and conveyor-belt sorting simulation.
 
-### 5. Swipe Safe? Quantifying Dating-App Risk in Bangalore
+### 5. [Walmart Sales Performance Dashboard](https://github.com/jhnbosc0/Walmart-Sales-Performance-Dashboard)
+
+Developed an interactive Power BI dashboard to analyse Walmart's sales performance, revenue trends, product performance, and customer insights. Includes KPI tracking, regional sales analysis, product and customer segmentation, and interactive filtering to support data-driven business insights.
+
+### 6. Swipe Safe? Quantifying Dating-App Risk in Bangalore
+
 Analysed 470+ survey responses, including real and LLM-generated responses, to investigate dating-app safety risks. Performed data preprocessing, exploratory and statistical analysis, predictive modelling, and dashboard development.
 
 ## Education
